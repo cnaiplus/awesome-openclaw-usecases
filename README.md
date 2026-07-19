@@ -31,7 +31,7 @@ Solving the bottleneck of OpenClaw adaptation: Not ~~skills~~, but finding **way
 |------|-------------|
 | [Daily Reddit Digest](usecases/daily-reddit-digest.md) | Summarize a curated digest of your favourite subreddits, based on your preferences. |
 | [Daily YouTube Digest](usecases/daily-youtube-digest.md) | Get daily summaries of new videos from your favorite channels — never miss content from creators you follow. |
-| [X Account Analysis](usecases/x-account-analysis.md) | Get a qualitative analysis of your X account.|
+| [X Account Analysis](usecases/x-account-analysis.md) | Get a qualitative X account analysis with tweet search, follower export, monitoring, and approval-gated posting paths. |
 | [Multi-Source Tech News Digest](usecases/multi-source-tech-news-digest.md) | Automatically aggregate and deliver quality-scored tech news from 109+ sources (RSS, Twitter/X, GitHub, web search) via natural language. |
 
 ## Creative & Building

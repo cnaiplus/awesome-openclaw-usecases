@@ -36,7 +36,7 @@ OpenClaw 도입의 병목은 ~~스킬~~이 아닙니다. **내 삶을 개선할 
 |------|------|
 | [일일 Reddit 다이제스트](usecases/daily-reddit-digest.md) | 취향에 맞는 서브레딧 인기 게시물을 매일 요약해서 전달합니다. |
 | [일일 YouTube 다이제스트](usecases/daily-youtube-digest.md) | 구독 채널의 새 영상을 매일 요약해서 놓치지 않게 해줍니다. |
-| [X 계정 분석](usecases/x-account-analysis.md) | 내 X 계정에 대한 정성적 분석을 제공합니다. |
+| [X 계정 분석](usecases/x-account-analysis.md) | 트윗 검색, 팔로워 내보내기, 모니터링, 승인 기반 게시 경로로 X 계정을 정성 분석합니다. |
 | [멀티소스 테크 뉴스 다이제스트](usecases/multi-source-tech-news-digest.md) | RSS, Twitter/X, GitHub, 웹 검색 등 109개 이상 소스에서 품질 점수로 랭킹된 기술 뉴스를 자동 수집·전달합니다. |
 
 ## 창작 및 빌딩

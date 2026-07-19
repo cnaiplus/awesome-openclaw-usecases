@@ -33,7 +33,7 @@
 |------|-------------|
 | [每日 Reddit 摘要](usecases/daily-reddit-digest.md) | 根据你的偏好，总结你喜爱的 subreddit 的精选摘要。 |
 | [每日 YouTube 摘要](usecases/daily-youtube-digest.md) | 获取你关注频道的每日新视频摘要 —— 不错过你关注创作者的任何内容。 |
-| [X 账号分析](usecases/x-account-analysis.md) | 获取你的 X 账号的定性分析。|
+| [X 账号分析](usecases/x-account-analysis.md) | 结合推文搜索、关注者导出、账号监控和需确认的发帖路径，获取 X 账号定性分析。 |
 | [多源科技新闻摘要](usecases/multi-source-tech-news-digest.md) | 自动聚合和分发来自 109+ 来源（RSS、Twitter/X、GitHub、网页搜索）的质量评分科技新闻。 |
 
 ## 创意与构建
@@ -45,7 +45,6 @@
 | [多智能体内容工厂](usecases/content-factory.md) | 在 Discord 中运行多智能体内容流水线 —— 研究、写作和缩略图智能体在专用频道中协同工作。 |
 | [自主游戏开发流水线](usecases/autonomous-game-dev-pipeline.md) | 教育游戏开发的完整生命周期管理：从待办事项选择到实现、注册、文档和 git 提交。强制执行"Bug 优先"政策。 |
 | [播客制作流水线](usecases/podcast-production-pipeline.md) | 自动化完整的播客工作流程 —— 嘉宾研究、节目大纲、节目笔记和社交媒体推广 —— 从选题到可发布的素材。 |
-| [习惯追踪与签到](usecases/habit-tracker-checkins.md) | 带有主动提醒和目标调整的代理驱动习惯追踪器。 |
 
 ## 基础设施与 DevOps
 
